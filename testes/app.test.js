@@ -10,6 +10,10 @@ test('novoGasto aceita vírgula e arredonda', () => {
   const g = L.novoGasto(' mercado ', '12,345', 'mercado', '2026-11-29');
   assert.equal(g.valor, 12.35); assert.equal(g.descricao, 'mercado'); assert.equal(g.data, '2026-11-29');
 });
+test('data é a do relógio local, não UTC (gasto das 22h fica no dia certo)', () => {
+  assert.equal(L.hoje(new Date(2026, 10, 29, 22, 30)), '2026-11-29');
+  assert.equal(L.hoje(new Date(2026, 11, 31, 23, 59)), '2026-12-31');
+});
 test('novoGasto recusa vazio e valor inválido', () => {
   assert.throws(() => L.novoGasto('', '10'));
   assert.throws(() => L.novoGasto('x', '-1'));

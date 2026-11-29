@@ -52,7 +52,7 @@ The full manual, from empty folder to the app in all three places, is in **[PLAY
 ```bash
 git clone https://github.com/inematds/apps-free && cd apps-free
 
-# testes da lógica, do PWA e "nada do Claude no código" (8)
+# testes da lógica, do PWA e "nada do Claude no código" (9)
 node --test testes/app.test.js
 
 # navegador de verdade: anota, recarrega, corta a internet e reabre (5 conferências; precisa do playwright)
@@ -80,7 +80,7 @@ npm run smoke                                  # abre, confere a tela e fecha (g
 |---|---|
 | `app/` | the sample app "Meus gastos" (HTML + JS, no build): `logica.js` (calculations, CSV, backup), `app.js` (screen), `sw.js` (offline), `manifest.webmanifest` (install on the phone) |
 | `desktop/` | the desktop program (Electron): `main.js` opens `app/` from disk, with tray and shortcut |
-| `testes/app.test.js` | 8 tests (node --test) |
+| `testes/app.test.js` | 9 tests (node --test) |
 | `testes/navegador.mjs` | test in Chromium with the internet cut off |
 | `prompts/PEDIDOS.md` | ready-made requests |
 | `PLAYBOOK.md` | from empty folder to working app |
@@ -93,7 +93,7 @@ npm run smoke                                  # abre, confere a tela e fecha (g
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
 | 1 | Sample app | `app/` + `desktop/` | 🧠 |
-| 2 | Tests | `node --test testes/app.test.js` → 8 OK; `testes/navegador.mjs` → 5 ok (with the internet cut off); `npm run smoke` → `ok Meus gastos` | ⚙️ |
+| 2 | Tests | `node --test testes/app.test.js` → 9 OK; `testes/navegador.mjs` → 5 ok (with the internet cut off); `npm run smoke` → `ok Meus gastos` | ⚙️ |
 | 3 | Guide | `guia/index.html` (PT) → `inema-traduz` → `guia/en/`, `guia/es/`; independent reviewer | 🧠 |
 | 4 | Publish | `git push` (GitHub Pages via Actions publishes the guide and the app at `/app/`) + portal (`atualiza-portal`) | 🧠 |
 | 5 | Videos | explicavideo + r7ex reel on lives8; the embed goes into the `#video` of the 3 guides | 🧠 ⚙️ |

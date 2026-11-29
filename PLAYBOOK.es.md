@@ -43,7 +43,7 @@ apps-free/
 │   ├── main.js               programa de computadora: ventana, bandeja, atajo
 │   └── package.json          Electron 33
 ├── testes/
-│   ├── app.test.js           8 pruebas (node --test)
+│   ├── app.test.js           9 pruebas (node --test)
 │   └── navegador.mjs         prueba en Chromium con internet cortado
 └── .github/workflows/pages.yml   publica en GitHub Pages en cada push
 ```
@@ -56,7 +56,7 @@ apps-free/
 git clone https://github.com/inematds/apps-free ~/projetos/meu-app && cd ~/projetos/meu-app
 node --test testes/app.test.js
 ```
-Verificación: `ℹ pass 8` y `ℹ fail 0`.
+Verificación: `ℹ pass 9` y `ℹ fail 0`.
 
 ### Paso 2 — Cambia el ejemplo por TU app · 🤖 Claude Code/Codex
 

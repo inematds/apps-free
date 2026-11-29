@@ -1,5 +1,5 @@
 /* Service worker: guarda os arquivos do app no aparelho para ele abrir sem internet. */
-const VERSAO = 'meus-gastos-v1';
+const VERSAO = 'meus-gastos-v2';
 const ARQUIVOS = ['./', 'index.html', 'app.js', 'logica.js', 'manifest.webmanifest', 'icones/icone-192.png', 'icones/icone-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSAO).then(c => c.addAll(ARQUIVOS)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(

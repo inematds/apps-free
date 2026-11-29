@@ -3,6 +3,11 @@
 (function (raiz) {
   'use strict';
 
+  function hoje(d) { // data LOCAL (toISOString é UTC: depois das 21h no Brasil já seria amanhã)
+    d = d || new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+
   function novoGasto(descricao, valor, categoria, data) {
     const v = Number(String(valor).replace(',', '.'));
     if (!descricao || !String(descricao).trim()) throw new Error('descrição vazia');
@@ -12,7 +17,7 @@
       descricao: String(descricao).trim().slice(0, 120),
       valor: Math.round(v * 100) / 100,
       categoria: (categoria && String(categoria).trim()) || 'outros',
-      data: data || new Date().toISOString().slice(0, 10),
+      data: data || hoje(),
     };
   }
 
@@ -51,6 +56,6 @@
     return atuais.concat(novos.filter(g => !ids.has(g.id)));
   }
 
-  const api = { novoGasto, doMes, total, porCategoria, paraCSV, importar, juntar };
+  const api = { hoje, novoGasto, doMes, total, porCategoria, paraCSV, importar, juntar };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else raiz.Logica = api;
 })(typeof self !== 'undefined' ? self : this);

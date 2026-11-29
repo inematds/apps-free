@@ -5,7 +5,7 @@
   'use strict';
   const L = window.Logica, CHAVE = 'apps-free:gastos';
   const $ = id => document.getElementById(id);
-  let gastos = ler(), mes = new Date().toISOString().slice(0, 7);
+  let gastos = ler(), mes = L.hoje().slice(0, 7);
 
   function ler() { try { return JSON.parse(localStorage.getItem(CHAVE)) || []; } catch (e) { return []; } }
   function salvar() { try { localStorage.setItem(CHAVE, JSON.stringify(gastos)); } catch (e) { aviso('Não deu para salvar neste aparelho.'); } }
@@ -43,7 +43,7 @@
     e.preventDefault();
     try {
       gastos.push(L.novoGasto($('desc').value, $('valor').value, $('cat').value));
-      salvar(); $('desc').value = ''; $('valor').value = ''; mes = new Date().toISOString().slice(0, 7); desenhar(); aviso('Anotado.');
+      salvar(); $('desc').value = ''; $('valor').value = ''; mes = L.hoje().slice(0, 7); desenhar(); aviso('Anotado.');
     } catch (err) { aviso('Confira: ' + err.message + '.'); }
   });
   function trocaMes(d) { const [a, m] = mes.split('-').map(Number); const x = new Date(a, m - 1 + d, 1); mes = x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0'); desenhar(); }
@@ -54,7 +54,7 @@
     document.body.appendChild(a); a.click(); a.remove();
   }
   $('csv').onclick = () => baixar('gastos-' + mes + '.csv', L.paraCSV(L.doMes(gastos, mes)), 'text/csv');
-  $('exp').onclick = () => baixar('meus-gastos-' + new Date().toISOString().slice(0, 10) + '.json', JSON.stringify({ gastos }, null, 1), 'application/json');
+  $('exp').onclick = () => baixar('meus-gastos-' + L.hoje() + '.json', JSON.stringify({ gastos }, null, 1), 'application/json');
   $('imp').onchange = e => {
     const f = e.target.files[0]; if (!f) return;
     f.text().then(t => { const n = L.importar(t); const antes = gastos.length; gastos = L.juntar(gastos, n); salvar(); desenhar(); aviso((gastos.length - antes) + ' gasto(s) trazidos da cópia.'); })
@@ -72,7 +72,7 @@
   };
   setInterval(() => {
     let h; try { h = localStorage.getItem(CHAVE + ':lembrete'); } catch (e) {}
-    const agora = new Date(), hoje = agora.toISOString().slice(0, 10);
+    const agora = new Date(), hoje = L.hoje(agora);
     if (h && agora.getHours() === 20 && localStorage.getItem(CHAVE + ':avisado') !== hoje && Notification.permission === 'granted') {
       new Notification('Meus gastos', { body: 'Anote os gastos de hoje.' });
       localStorage.setItem(CHAVE + ':avisado', hoje);

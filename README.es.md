@@ -52,7 +52,7 @@ El manual completo, desde la carpeta vacía hasta la app en los tres lugares, es
 ```bash
 git clone https://github.com/inematds/apps-free && cd apps-free
 
-# testes da lógica, do PWA e "nada do Claude no código" (8)
+# testes da lógica, do PWA e "nada do Claude no código" (9)
 node --test testes/app.test.js
 
 # navegador de verdade: anota, recarrega, corta a internet e reabre (5 conferências; precisa do playwright)
@@ -80,7 +80,7 @@ npm run smoke                                  # abre, confere a tela e fecha (g
 |---|---|
 | `app/` | la app de ejemplo "Meus gastos" (HTML + JS, sin build): `logica.js` (cuentas, CSV, copia), `app.js` (pantalla), `sw.js` (sin internet), `manifest.webmanifest` (instalar en el celular) |
 | `desktop/` | el programa de computadora (Electron): `main.js` abre `app/` desde el disco, con bandeja y atajo |
-| `testes/app.test.js` | 8 pruebas (node --test) |
+| `testes/app.test.js` | 9 pruebas (node --test) |
 | `testes/navegador.mjs` | prueba en Chromium con internet cortado |
 | `prompts/PEDIDOS.md` | pedidos listos |
 | `PLAYBOOK.md` | desde la carpeta vacía hasta la app funcionando |
@@ -93,7 +93,7 @@ npm run smoke                                  # abre, confere a tela e fecha (g
 | # | Paso | Comando / qué ocurre | Quién |
 |---|---|---|---|
 | 1 | App de ejemplo | `app/` + `desktop/` | 🧠 |
-| 2 | Pruebas | `node --test testes/app.test.js` → 8 OK; `testes/navegador.mjs` → 5 ok (con internet cortado); `npm run smoke` → `ok Meus gastos` | ⚙️ |
+| 2 | Pruebas | `node --test testes/app.test.js` → 9 OK; `testes/navegador.mjs` → 5 ok (con internet cortado); `npm run smoke` → `ok Meus gastos` | ⚙️ |
 | 3 | Guía | `guia/index.html` (PT) → `inema-traduz` → `guia/en/`, `guia/es/`; revisor independiente | 🧠 |
 | 4 | Publicar | `git push` (GitHub Pages mediante Actions publica la guía y la app en `/app/`) + portal (`atualiza-portal`) | 🧠 |
 | 5 | Videos | explicavideo + reel r7ex en lives8; el embed entra en el `#video` de las 3 guías | 🧠 ⚙️ |
@@ -108,7 +108,7 @@ npm run smoke                                  # abre, confere a tela e fecha (g
 
 ## Probado y no probado (29/11/2026)
 
-- Probado: 8 pruebas de la lógica; navegador Chromium con internet cortado; Electron 33 en Linux (smoke).
+- Probado: 9 pruebas de la lógica; navegador Chromium con internet cortado; Electron 33 en Linux (smoke).
 - No probado: Windows y Mac, celular físico (Android/iPhone), Supabase y Composio (opcionales, descritos en los pedidos).
 
 ---

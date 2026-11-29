@@ -43,7 +43,7 @@ apps-free/
 │   ├── main.js               desktop program: window, tray, shortcut
 │   └── package.json          Electron 33
 ├── testes/
-│   ├── app.test.js           8 tests (node --test)
+│   ├── app.test.js           9 tests (node --test)
 │   └── navegador.mjs         test in Chromium with the internet cut off
 └── .github/workflows/pages.yml   publishes to GitHub Pages on every push
 ```
@@ -56,7 +56,7 @@ apps-free/
 git clone https://github.com/inematds/apps-free ~/projetos/meu-app && cd ~/projetos/meu-app
 node --test testes/app.test.js
 ```
-Check: `ℹ pass 8` and `ℹ fail 0`.
+Check: `ℹ pass 9` and `ℹ fail 0`.
 
 ### Step 2 — Swap the example for YOUR app · 🤖 Claude Code/Codex
 
