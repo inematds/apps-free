@@ -1,0 +1,14 @@
+{
+  "name": "meus-gastos-desktop",
+  "version": "1.0.0",
+  "description": "Programa de computador do app de exemplo do kit apps-free (INEMA): funciona sem internet.",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "smoke": "electron . --smoke --no-sandbox"
+  },
+  "devDependencies": {
+    "electron": "33.2.1"
+  }
+}

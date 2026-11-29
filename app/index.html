@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meus gastos</title>
+<meta name="description" content="App de exemplo do kit apps-free: seus gastos no seu aparelho, funciona sem internet.">
+<meta name="theme-color" content="#0c0c10">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-192.png">
+<style>
+  :root{--bg:#0c0c10;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--am:#FACC15;--tinta:#1a1206;color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+  main{max-width:560px;margin:0 auto;padding:20px 16px 40px}
+  h1{font-size:1.5rem;margin:0 0 4px}
+  .sub{color:var(--mut);margin:0 0 18px;font-size:.92rem}
+  form{display:grid;grid-template-columns:1fr 110px;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+  input,select,button{font:inherit;border-radius:8px;border:1px solid var(--line);background:#0f0f15;color:var(--txt);padding:10px;min-height:44px}
+  form .larga{grid-column:1/-1}
+  button{background:var(--am);color:var(--tinta);border-color:var(--am);font-weight:700;cursor:pointer}
+  button.sec{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .total{display:flex;justify-content:space-between;align-items:baseline;margin:20px 0 8px}
+  .total b{font-size:2rem;color:var(--am)}
+  .mes{display:flex;gap:8px;align-items:center}
+  ul{list-style:none;margin:0;padding:0}
+  li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+  li small{color:var(--mut)}
+  li button{min-height:32px;padding:2px 10px;background:transparent;color:var(--mut);border-color:var(--line)}
+  .cats li{border:0;padding:4px 0}
+  .barra{height:8px;background:var(--am);border-radius:4px;margin-top:4px}
+  .acoes{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .estado{color:var(--mut);font-size:.85rem;margin-top:14px}
+  h2{font-size:1.05rem;margin:22px 0 6px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Meus gastos</h1>
+  <p class="sub">Os dados ficam só neste aparelho. Funciona sem internet.</p>
+
+  <form id="f">
+    <input id="desc" class="larga" placeholder="O que foi? (ex.: mercado)" required maxlength="120" aria-label="Descrição">
+    <input id="valor" inputmode="decimal" placeholder="Valor" required aria-label="Valor em reais">
+    <select id="cat" aria-label="Categoria">
+      <option>casa</option><option>mercado</option><option>transporte</option><option>saúde</option><option>lazer</option><option>outros</option>
+    </select>
+    <button class="larga" type="submit">Anotar gasto</button>
+  </form>
+
+  <div class="total">
+    <div class="mes"><button class="sec" id="ant" type="button" aria-label="Mês anterior">‹</button><span id="mesTxt"></span><button class="sec" id="prox" type="button" aria-label="Próximo mês">›</button></div>
+    <b id="tot">R$ 0,00</b>
+  </div>
+
+  <h2>Por categoria</h2>
+  <ul class="cats" id="cats"></ul>
+  <h2>Anotados</h2>
+  <ul id="lista"></ul>
+
+  <div class="acoes">
+    <button class="sec" id="csv" type="button">Baixar planilha (CSV)</button>
+    <button class="sec" id="exp" type="button">Guardar cópia (JSON)</button>
+    <label class="sec" style="display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:8px;padding:0 12px;min-height:44px;cursor:pointer">Trazer cópia<input id="imp" type="file" accept="application/json" hidden></label>
+    <button class="sec" id="lembrar" type="button">Lembrar às 20h</button>
+  </div>
+  <p class="estado" id="estado"></p>
+</main>
+<script src="logica.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
