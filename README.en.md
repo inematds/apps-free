@@ -43,6 +43,35 @@ More requests (data in an online database, calendar, publishing): [prompts/PEDID
 
 Before you leave: see what ties your app down in [The Claude /APPs trap](https://inematds.github.io/claudeapps-armadilha/guia/en/).
 
+## How much it costs
+
+The guide and the kit are free, and the ready-made app opens without a subscription. To rebuild your app, you need access to Claude Code or Codex: check the price on the official site. You only pay per use if you want a paid AI with an API key inside the app.
+
+- **🧠 AI:** Claude Code or Codex reads the kit and rebuilds your app. That uses up your plan's limit. The example app doesn't use AI.
+- **⚙️ Software, no AI:** The app runs in the browser, on your phone and on your computer, with the data on your device. Using and testing it doesn't use any AI.
+- **🔌 External service:** The example doesn't call any. Optional, not tested in the kit: Supabase and Composio, with a free plan. AI with an API key inside the app charges per use.
+
+## What’s in the kit
+
+This kit helps you rebuild, with the help of your AI, the app you created in Claude as your own app, one that opens without internet on your computer and on your phone. Here’s what you get:
+
+**The main pieces**
+
+- **[Example app "My expenses"](app/index.html)**: records expenses, totals the month and splits it by category; the data stays stored on the device itself.
+- **[Data copy and spreadsheet](app/app.js)**: downloads a copy of all your expenses, brings that copy back in without duplicates and creates a spreadsheet for the month.
+- **[8 p.m. reminder](app/app.js)**: shows an alert to record the day's expenses, if you allow it and the app is open at that time.
+- **[The piece that opens without internet](app/sw.js)**: stores the app's files on the device on the first visit, so it opens later with no connection.
+- **[Info sheet for installing on your phone](app/manifest.webmanifest)**: tells your phone the app's name, color and icons, so it goes on the home screen and opens like an app.
+- **[Computer program](desktop/main.js)**: opens the same app in its own window, with an icon near the clock and a keyboard shortcut; requires Node.js.
+- **[Five ready-made prompts (in Portuguese)](prompts/PEDIDOS.md)**: help your AI rebuild the app and put it on your phone and on your computer; you can also keep the same data on all your devices (optional) and connect it to your calendar (optional).
+
+**What comes with it**
+
+- **[Manual from an empty folder to a working app](PLAYBOOK.en.md)**: shows every step, how to check that it worked and what to do about the most common errors.
+- **[Tests for the math and the pieces](testes/app.test.js)**: check totals, dates, the spreadsheet, the copy and the installation, and that no tie to Claude is left; they use Node.js.
+- **[Test with the internet cut off](testes/navegador.mjs)**: records an expense in a real browser, cuts the internet and checks that the app reopens with the data; uses Playwright.
+- **[Automatic publishing](.github/workflows/pages.yml)**: publishes the app's page on GitHub with every change you send, once you turn this option on in your account.
+
 ---
 
 ## Technical setup

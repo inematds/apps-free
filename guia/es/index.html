@@ -363,7 +363,7 @@
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Secciones">
-    <a href="#jeitos">Los 3 lugares</a><a href="#importantes">Dudas</a><a href="#comecar">En la práctica</a><a href="#video">Videos</a><a href="#prova">Medido</a>
+    <a href="#jeitos">Los 3 lugares</a><a href="#importantes">Dudas</a><a href="#kit">Qué incluye el kit</a><a href="#comecar">En la práctica</a><a href="#video">Videos</a><a href="#prova">Medido</a>
   </nav>
   <span class="lang" aria-label="Idioma">
     <a href="../">PT</a>
@@ -399,7 +399,7 @@
 <main>
 
 <section id="resumo"><div class="wrap"><div class="col">
-  <p class="kicker">En una frase</p>
+  <p class="kicker">Para qué sirve este kit</p>
   <p class="frase"><strong>Quieres que la app que usas todos los días funcione siempre, en tu computadora y en tu celular, sin pedirle permiso a nadie.</strong> La app instalada por Claude vive en la cuenta de Claude. Este kit gratuito le enseña a la IA a rehacer esa app como tuya y trae:</p>
   <ul class="tres-j">
     <li><b>una app de ejemplo lista</b>, "Mis gastos", que ya funciona en los tres lugares;</li>
@@ -588,6 +588,28 @@
   </div>
 </div></section>
 
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker">Cuánto cuesta</p>
+<h2>Qué es gratis y qué gasta IA</h2>
+<p class="sub">La guía y el kit son gratuitos, y la app lista se abre sin suscripción. Para rehacer tu app, necesitas tener acceso a Claude Code o a Codex: revisa el precio en el sitio oficial. Solo hay cobro por uso si quieres una IA de pago por clave dentro de la app.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Claude Code o Codex lee el kit y rehace tu app. Eso gasta el límite de tu plan. La app de ejemplo no usa IA.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>La app funciona en el navegador, en el celular y en la computadora, con los datos en tu dispositivo. Usarla y probarla no gasta IA.</p></div>
+<div class="cu-c"><h3>🔌 Servicio externo</h3><p>El ejemplo no llama a ninguna. Opcionales, no probados en el kit: Supabase y Composio, con plan gratis. La IA por clave dentro de la app cobra por uso.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quién lo hace</th><th>Qué gasta</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td data-l="Etapa">Pegar el pedido y rehacer la app como tuya</td><td data-l="Quién lo hace">🧠 Claude Code o Codex</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Ver el plan y el costo de cada parte y dar el sí</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Usar la app en el navegador, incluso sin internet</td><td data-l="Quién lo hace">⚙️ navegador</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Publicar la página para instalarla en el celular</td><td data-l="Quién lo hace">🧠 Claude Code o Codex, con tu cuenta de alojamiento</td><td data-l="Qué gasta">límite de tu plan; alojamiento gratis</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Abrirla como programa en la computadora</td><td data-l="Quién lo hace">⚙️ Electron</td><td data-l="Qué gasta">gratis</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Opcional: guardar los datos en internet</td><td data-l="Quién lo hace">🔌 Supabase</td><td data-l="Qué gasta">plan gratis</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Opcional: conectar la app al calendario</td><td data-l="Quién lo hace">🔌 Composio</td><td data-l="Qué gasta">plan gratis</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+</table></div>
+<p class="cu-n">Al 29/11/2026, el manual del kit registraba costo cero para GitHub Pages y Electron; revisa los límites de los planes gratis en los sitios oficiales.</p>
+</div></section>
+
 <section id="precisa"><div class="wrap">
   <p class="kicker">Antes de empezar</p>
   <h2>Lo que necesitas tener, y lo que el kit no promete</h2>
@@ -609,6 +631,35 @@
       </ul>
     </div>
   </div>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<p class="kicker">Qué incluye el kit</p>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a rehacer, con la ayuda de tu IA, la app que creaste en Claude como una app tuya, que abre sin internet en la computadora y en el celular. Para eso, recibes todo lo que está en la lista de abajo. El kit es gratis y viene en una sola carpeta; tu IA lee las piezas y rehace la app cuando pegas el pedido.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Las piezas principales</h3>
+<ul class="lista sim">
+<li><div><strong>App de ejemplo "Mis gastos"</strong><span>anota gastos, suma el mes y separa por categoría; los datos quedan guardados en tu propio dispositivo.</span></div></li>
+<li><div><strong>Copia de los datos y hoja de cálculo</strong><span>descarga una copia de todos los gastos, trae esa copia de vuelta sin repetir y genera una hoja de cálculo del mes.</span></div></li>
+<li><div><strong>Recordatorio de las 8 p. m.</strong><span>muestra un aviso para anotar los gastos del día, si lo permites y la app está abierta a esa hora.</span></div></li>
+<li><div><strong>Pieza que abre sin internet</strong><span>guarda los archivos de la app en el dispositivo en la primera visita, para que después abra sin conexión.</span></div></li>
+<li><div><strong>Ficha para instalar en el celular</strong><span>le dice al celular el nombre, el color y los íconos de la app, para que vaya a la pantalla de inicio y abra como aplicación.</span></div></li>
+<li><div><strong>Programa de computadora</strong><span>abre la misma app en ventana propia, con ícono cerca del reloj y atajo de teclado; necesita Node.js.</span></div></li>
+<li><div><strong>Cinco pedidos listos (en portugués)</strong><span>ayudan a tu IA a rehacer la app y ponerla en el celular y en la computadora; opcional: tener los mismos datos en todos tus dispositivos y conectarla al calendario.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que viene incluido</h3>
+<ul class="lista sim">
+<li><div><strong>Manual desde la carpeta vacía hasta la app</strong><span>muestra cada paso, cómo comprobar que salió bien y qué hacer en los errores más comunes.</span></div></li>
+<li><div><strong>Pruebas de las cuentas y de las piezas</strong><span>revisan sumas, fechas, hoja de cálculo, copia e instalación, y que no haya quedado ninguna conexión con Claude; usan Node.js.</span></div></li>
+<li><div><strong>Prueba con internet cortado</strong><span>anota un gasto en un navegador real, corta el internet y comprueba que la app vuelva a abrir con los datos; usa Playwright.</span></div></li>
+<li><div><strong>Publicación automática</strong><span>publica la página de la app en GitHub con cada cambio enviado, después de que activas esa opción en tu cuenta.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap"><div class="col">

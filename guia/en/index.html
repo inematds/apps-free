@@ -363,7 +363,7 @@
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Sections">
-    <a href="#jeitos">The 3 places</a><a href="#importantes">Questions</a><a href="#comecar">Hands-on</a><a href="#video">Videos</a><a href="#prova">Measured</a>
+    <a href="#jeitos">The 3 places</a><a href="#importantes">Questions</a><a href="#kit">What’s in the kit</a><a href="#comecar">Hands-on</a><a href="#video">Videos</a><a href="#prova">Measured</a>
   </nav>
   <span class="lang" aria-label="Language">
     <a href="../">PT</a>
@@ -399,7 +399,7 @@
 <main>
 
 <section id="resumo"><div class="wrap"><div class="col">
-  <p class="kicker">In one sentence</p>
+  <p class="kicker">What this kit is for</p>
   <p class="frase"><strong>You want the app you use every day to always work, on your computer and on your phone, without asking anyone's permission.</strong> The app installed by Claude lives in the Claude account. This free kit teaches the AI to rebuild that app as your own and includes:</p>
   <ul class="tres-j">
     <li><b>a ready-made example app</b>, "My expenses", which already runs in all three places;</li>
@@ -588,6 +588,28 @@
   </div>
 </div></section>
 
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker">How much it costs</p>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide and the kit are free, and the ready-made app opens without a subscription. To rebuild your app, you need access to Claude Code or Codex: check the price on the official site. You only pay per use if you want a paid AI with an API key inside the app.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>Claude Code or Codex reads the kit and rebuilds your app. That uses up your plan's limit. The example app doesn't use AI.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>The app runs in the browser, on your phone and on your computer, with the data on your device. Using and testing it doesn't use any AI.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>The example doesn't call any. Optional, not tested in the kit: Supabase and Composio, with a free plan. AI with an API key inside the app charges per use.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Paste the prompt and rebuild the app as your own</td><td data-l="Who does it">🧠 Claude Code or Codex</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">See the plan and the cost of each part and give your yes</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Use the app in the browser, even without internet</td><td data-l="Who does it">⚙️ browser</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Publish the page to install it on your phone</td><td data-l="Who does it">🧠 Claude Code or Codex, with your hosting account</td><td data-l="What it uses">your plan's limit; free hosting</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Open it as a program on your computer</td><td data-l="Who does it">⚙️ Electron</td><td data-l="What it uses">free</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Optional: store the data on the internet</td><td data-l="Who does it">🔌 Supabase</td><td data-l="What it uses">free plan</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Optional: connect the app to your calendar</td><td data-l="Who does it">🔌 Composio</td><td data-l="What it uses">free plan</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+</table></div>
+<p class="cu-n">As of November 29, 2026, the kit's manual listed zero cost for GitHub Pages and Electron; check the limits of the free plans on the official sites.</p>
+</div></section>
+
 <section id="precisa"><div class="wrap">
   <p class="kicker">Before you start</p>
   <h2>What you need to have, and what the kit doesn't promise</h2>
@@ -609,6 +631,35 @@
       </ul>
     </div>
   </div>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<p class="kicker">What’s in the kit</p>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you rebuild, with the help of your AI, the app you created in Claude as your own app, one that opens without internet on your computer and on your phone. You get everything in the list below. The kit is free and lives in a single folder; your AI reads the pieces and rebuilds the app when you paste the prompt.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>Example app "My expenses"</strong><span>records expenses, totals the month and splits it by category; the data stays stored on the device itself.</span></div></li>
+<li><div><strong>Data copy and spreadsheet</strong><span>downloads a copy of all your expenses, brings that copy back in without duplicates and creates a spreadsheet for the month.</span></div></li>
+<li><div><strong>8 p.m. reminder</strong><span>shows an alert to record the day's expenses, if you allow it and the app is open at that time.</span></div></li>
+<li><div><strong>The piece that opens without internet</strong><span>stores the app's files on the device on the first visit, so it opens later with no connection.</span></div></li>
+<li><div><strong>Info sheet for installing on your phone</strong><span>tells your phone the app's name, color and icons, so it goes on the home screen and opens like an app.</span></div></li>
+<li><div><strong>Computer program</strong><span>opens the same app in its own window, with an icon near the clock and a keyboard shortcut; requires Node.js.</span></div></li>
+<li><div><strong>Five ready-made prompts (in Portuguese)</strong><span>help your AI rebuild the app and put it on your phone and on your computer; you can also keep the same data on all your devices (optional) and connect it to your calendar (optional).</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>Manual from an empty folder to a working app</strong><span>shows every step, how to check that it worked and what to do about the most common errors.</span></div></li>
+<li><div><strong>Tests for the math and the pieces</strong><span>check totals, dates, the spreadsheet, the copy and the installation, and that no tie to Claude is left; they use Node.js.</span></div></li>
+<li><div><strong>Test with the internet cut off</strong><span>records an expense in a real browser, cuts the internet and checks that the app reopens with the data; uses Playwright.</span></div></li>
+<li><div><strong>Automatic publishing</strong><span>publishes the app's page on GitHub with every change you send, once you turn this option on in your account.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap"><div class="col">

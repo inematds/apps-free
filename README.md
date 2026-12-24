@@ -43,6 +43,35 @@ Mais pedidos (dados em banco na internet, agenda, publicar): [prompts/PEDIDOS.md
 
 Antes de sair: veja o que prende o seu app em [A armadilha do /APPs do Claude](https://inematds.github.io/claudeapps-armadilha/guia/).
 
+## Quanto custa
+
+O guia e o kit são gratuitos, e o app pronto abre sem assinatura. Para refazer o seu app, você precisa ter acesso ao Claude Code ou ao Codex: confira o preço no site oficial. Só há cobrança por uso se você quiser uma IA paga por chave dentro do app.
+
+- **🧠 IA:** O Claude Code ou o Codex lê o kit e refaz o seu app. Isso gasta o limite do seu plano. O app de exemplo não usa IA.
+- **⚙️ Programa, sem IA:** O app roda no navegador, no celular e no computador, com os dados no seu aparelho. Usar e testar não gasta IA.
+- **🔌 Serviço externo:** O exemplo não chama nenhuma. Opcionais, não testados no kit: Supabase e Composio, com plano grátis. IA por chave dentro do app cobra por uso.
+
+## O que vem no kit
+
+Este kit serve para você refazer, com a ajuda da sua IA, o app que criou no Claude como um app seu, que abre sem internet no computador e no celular. Para isso, você recebe:
+
+**As peças principais**
+
+- **[App de exemplo "Meus gastos"](app/index.html)**: anota gastos, soma o mês e separa por categoria; os dados ficam guardados no próprio aparelho.
+- **[Cópia dos dados e planilha](app/app.js)**: baixa uma cópia de todos os gastos, traz essa cópia de volta sem repetir e gera uma planilha do mês.
+- **[Lembrete das 20h](app/app.js)**: mostra um aviso para anotar os gastos do dia, se você permitir e o app estiver aberto nessa hora.
+- **[Peça que abre sem internet](app/sw.js)**: guarda os arquivos do app no aparelho na primeira visita, para ele abrir depois sem conexão.
+- **[Ficha para instalar no celular](app/manifest.webmanifest)**: diz ao celular o nome, a cor e os ícones do app, para ele ir à tela inicial e abrir como aplicativo.
+- **[Programa de computador](desktop/main.js)**: abre o mesmo app em janela própria, com ícone perto do relógio e atalho de teclado; precisa do Node.js.
+- **[Cinco pedidos prontos](prompts/PEDIDOS.md)**: ajuda a sua IA a refazer o app e pôr no celular e no computador; opcional: mesmos dados em todos os aparelhos e ligar à agenda.
+
+**O que vem junto**
+
+- **[Manual da pasta vazia ao app](PLAYBOOK.md)**: mostra cada passo, como conferir se deu certo e o que fazer nos erros mais comuns.
+- **[Testes das contas e das peças](testes/app.test.js)**: confere somas, datas, planilha, cópia e instalação, e se não sobrou ligação com o Claude; usa o Node.js.
+- **[Teste com a internet cortada](testes/navegador.mjs)**: anota um gasto num navegador real, corta a internet e confere se o app reabre com os dados; usa o Playwright.
+- **[Publicação automática](.github/workflows/pages.yml)**: publica a página do app no GitHub a cada mudança enviada, depois que você liga essa opção na sua conta.
+
 ---
 
 ## Instalação técnica
